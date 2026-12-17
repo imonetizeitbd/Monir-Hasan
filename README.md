@@ -1,6 +1,9 @@
-[![GitHub followers](https://img.shields.io/github/followers/imonetizeitbd?style=social)](https://github.com/imonetizeitbd)
-[![Website](https://img.shields.io/badge/Website-monirimonetizeit.com-blue)](https://monirimonetizeit.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://www.linkedin.com/in/imonetizeitbd/)
+- [![Live Free URL Shortener](https://img.shields.io/badge/Live%20Tool-URL%20Shortener-00C853?style=for-the-badge)](https://rent-girls.online/)
+- [![Portfolio](https://img.shields.io/badge/Portfolio-monirimonetizeit.com-0A66C2?style=for-the-badge)](https://monirimonetizeit.com/)
+- [![GitHub](https://img.shields.io/badge/GitHub-imonetizeitbd-181717?style=for-the-badge&logo=github)](https://github.com/imonetizeitbd)
+- [![Gravatar](https://img.shields.io/badge/Gravatar-Profile-1E8CBE?style=for-the-badge&logo=gravatar)](https://gravatar.com/imonetizeitbd)
+- [![Crunchbase](https://img.shields.io/badge/Crunchbase-Profile-0288D1?style=for-the-badge&logo=crunchbase)](https://www.crunchbase.com/person/monir-hasan-d607)
+- [![Google Knowledge Panel](https://img.shields.io/badge/Google-Knowledge%20Panel-4285F4?style=for-the-badge&logo=google)](https://www.google.com/search?kgmid=/g/11nr27v1wt)
 
 **Monir Hasan**  
 Sales Manager & Affiliate Specialist at **iMonetizeIt** (Hong Kong)
